@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kine Demos — Interactive Motion & SPA Showcase Studio</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <span class="orb"></span>
+          <div>
+            <strong>Kine Studio</strong>
+            <small>6 Interactive Demos</small>
+          </div>
+        </div>
+
+        <button id="global-cmd-btn" class="cmd-trigger" type="button">
+          <span>Quick jump...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+
+        <nav class="demo-nav" id="demo-nav" aria-label="Demos"></nav>
+
+        <div class="sidebar-footer">
+          <div class="motion-toggle">
+            <span>Slow-Mo (0.35x)</span>
+            <label class="switch">
+              <input id="slowmo-toggle" type="checkbox" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <a class="repo-link" href="https://github.com/yeshsurya/Kine" target="_blank" rel="noreferrer">
+            Powered by Kine &#8599;
+          </a>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div>
+            <div class="topbar-eyebrow" id="demo-eyebrow">DEMO 01 / 06</div>
+            <h1 class="topbar-title" id="demo-title">SaaS Command Center</h1>
+          </div>
+          <div class="topbar-actions">
+            <select id="transition-select" class="select-input" aria-label="Route transition preset">
+              <option value="fade-up">Route: fade-up</option>
+              <option value="slide-left">Route: slide-left</option>
+              <option value="scale">Route: scale</option>
+              <option value="blur">Route: blur</option>
+            </select>
+            <button id="replay-demo-btn" class="btn btn-ghost btn-sm" type="button">Replay View</button>
+          </div>
+        </header>
+
+        <main id="demo-outlet" class="outlet"></main>
+      </div>
+    </div>
+
+    <kine-command id="studio-command" placeholder="Switch demo or run studio action..."></kine-command>
+    <kine-toast-host position="bottom-right"></kine-toast-host>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060810" />
+      <stop offset="50%" stop-color="#0E1429" />
+      <stop offset="100%" stop-color="#080C17" />
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 80) rotate(25) scale(480 280)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 330) rotate(-18) scale(450 260)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="400" rx="24" fill="url(#bg)" />
+  <rect width="1280" height="400" rx="24" fill="url(#grid)" />
+  <rect width="1280" height="400" rx="24" fill="url(#g1)" />
+  <rect width="1280" height="400" rx="24" fill="url(#g2)" />
+  <rect x="1" y="1" width="1278" height="398" rx="23" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
+
+  <g transform="translate(640, 165)" text-anchor="middle">
+    <rect x="-152" y="-102" width="304" height="32" rx="16" fill="rgba(34,211,238,0.12)" stroke="rgba(34,211,238,0.35)" />
+    <text x="0" y="-81" fill="#67E8F9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">
+      6 LIVE INTERACTIVE SHOWCASES
+    </text>
+
+    <text x="0" y="6" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="82" font-weight="800" letter-spacing="-2.5">
+      Kine <tspan fill="url(#accent)">Demos</tspan>
+    </text>
+
+    <text x="0" y="52" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="500">
+      Full-stack SPA apps, FLIP Kanban, Spring Physics Studio, Timeline Director &amp; Scroll Stories
+    </text>
+
+    <g transform="translate(0, 92)">
+      <rect x="-440" y="0" width="136" height="34" rx="9" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.12)" />
+      <text x="-372" y="21" fill="#C7D2FE" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">01 SaaS SPA</text>
+
+      <rect x="-290" y="0" width="136" height="34" rx="9" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.12)" />
+      <text x="-222" y="21" fill="#67E8F9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">02 FLIP Kanban</text>
+
+      <rect x="-140" y="0" width="136" height="34" rx="9" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.12)" />
+      <text x="-72" y="21" fill="#6EE7B7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">03 Spring Lab</text>
+
+      <rect x="10" y="0" width="136" height="34" rx="9" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.12)" />
+      <text x="78" y="21" fill="#FCD34D" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">04 Storefront</text>
+
+      <rect x="160" y="0" width="136" height="34" rx="9" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.12)" />
+      <text x="228" y="21" fill="#F9A8D4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">05 Director</text>
+
+      <rect x="310" y="0" width="130" height="34" rx="9" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.12)" />
+      <text x="375" y="21" fill="#A5B4FC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">06 Scroll Story</text>
+    </g>
+  </g>
+</svg>
